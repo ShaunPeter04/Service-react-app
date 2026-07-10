@@ -4,6 +4,7 @@ import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
 import AddRequest from './components/AddRequest'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -11,8 +12,12 @@ function App() {
   return (
     <>
 
-      <AddRequest />
+      <BrowserRouter>
 
+        <Routes>
+          <Route path='/' element={<AddRequest />} />
+        </Routes>
+      </BrowserRouter>
     </>
   )
 }

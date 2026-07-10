@@ -1,9 +1,10 @@
 import React from 'react'
+import Navigation from './Navigation'
 
 const AddRequest = () => {
     return (
         <div>
-
+            <Navigation/>
             <br />
             <div className="container">
                 <div className="row">
