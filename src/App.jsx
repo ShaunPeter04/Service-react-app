@@ -6,6 +6,7 @@ import './App.css'
 import AddRequest from './components/AddRequest'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import ViewServiceRequest from './components/ViewServiceRequest'
+import SearchServiceRequest from './components/SearchServiceRequest'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -17,6 +18,7 @@ function App() {
 
         <Routes>
           <Route path='/' element={<AddRequest />} />
+          <Route path='/search' element={<SearchServiceRequest />} />
           <Route path='/view' element={<ViewServiceRequest />} />
 
         </Routes>
